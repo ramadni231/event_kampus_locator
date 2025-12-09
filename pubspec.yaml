@@ -1,0 +1,26 @@
+name: event_kampus_locator
+description: A new Flutter project.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Lokasi & alamat
+  geolocator: ^10.1.0
+  geocoding: ^2.1.0
+
+  # Peta
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
